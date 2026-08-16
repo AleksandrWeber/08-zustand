@@ -2,15 +2,15 @@
 
 import { useRouter } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
-import Modal from "../Modal/Modal";
-import { fetchNoteById } from "../../lib/api";
+import Modal from "../../../../components/Modal/Modal";
+import { fetchNoteById } from "../../../../lib/api";
 import css from "./NotePreview.module.css";
 
-interface NotePreviewProps {
+interface NotePreviewClientProps {
   id: string;
 }
 
-export default function NotePreview({ id }: NotePreviewProps) {
+export default function NotePreviewClient({ id }: NotePreviewClientProps) {
   const router = useRouter();
 
   const {
